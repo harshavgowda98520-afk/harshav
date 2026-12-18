@@ -1,0 +1,6 @@
+{
+  "name": "Balance — Harsha's Work & Family Planner",
+  "description": "Customizable work and family time management dashboard for Harsha to balance daily tasks, focus hours, family moments, calendar events, and personal preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
